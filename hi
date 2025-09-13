@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores.AI - AI-Powered Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #f8fafc; /* Vibrant White for primary text */
+            background-color: #000000; /* Black background */
+            cursor: none; /* Hide default cursor */
+        }
+        .bg-black {
+            background-color: #000000;
+        }
+        .text-black {
+            color: #000000;
+        }
+        .bg-red-accent {
+            background-color: #ef4444; /* Tailwind red-500 */
+        }
+        .text-red-accent {
+            color: #ef4444; /* Tailwind red-500 */
+        }
+        .text-vibrant-white {
+            color: #f8fafc;
+        }
+        .border-red-accent {
+            border-color: #ef4444;
+        }
+        .shadow-red {
+            box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.1), 0 4px 6px -2px rgba(239, 68, 68, 0.05);
+        }
+        .card-bg {
+            background-color: #1a1a1a;
+        }
+        .cursor-dot {
+            position: fixed;
+            width: 32px;
+            height: 32px;
+            background-color: #ef4444;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            mix-blend-mode: difference; /* This is the key change */
+        }
+        .cursor-dot.large {
+            width: 64px;
+            height: 64px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Custom Cursor Dot -->
+    <div class="cursor-dot"></div>
+
+    <!-- Header & Navigation -->
+    <header class="bg-black shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-vibrant-white">Flores.<span class="text-red-accent">AI</span></a>
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#andrew" class="text-vibrant-white hover:text-red-accent transition-colors duration-300">About Me</a>
+                <a href="#about" class="text-vibrant-white hover:text-red-accent transition-colors duration-300">Our Philosophy</a>
+                <a href="#services" class="text-vibrant-white hover:text-red-accent transition-colors duration-300">What We Do</a>
+                <a href="#testimonials" class="text-vibrant-white hover:text-red-accent transition-colors duration-300">Clients</a>
+                <a href="#contact" class="text-vibrant-white hover:text-red-accent transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-vibrant-white hover:text-red-accent focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-black text-vibrant-white py-24 md:py-32 flex items-center justify-center min-h-screen-minus-header">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4 animate-fade-in-up">
+                AI-Powered Marketing, Organically Grown.
+            </h1>
+            <p class="text-xl md:text-2xl font-light max-w-3xl mx-auto mb-8 animate-fade-in-up delay-200">
+                We combine the science of AI with the art of human creativity to plant the seeds of growth and watch your brand flourish.
+            </p>
+            <a href="#contact" class="inline-block bg-red-accent text-vibrant-white font-semibold py-4 px-10 rounded-full text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                Let's Grow Together
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="andrew" class="py-20 md:py-32 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">About Andrew Garcia</h2>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg leading-relaxed text-gray-400">
+                    My name is Andrew Garcia, a 25-year-old digital strategist from Gorham, Maine, soon relocating to Buffalo, New York. My journey in digital marketing began at age 14, crafting sports highlight edits on the now-defunct platform, Vine. This creative pursuit quickly grew into a passion, leading me to transition my work to Instagram. By the age of 17, my content had gained enough traction and a distinct style to get me signed to my first marketing agency, which solidified my path in the industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 md:py-32 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Our Philosophy</h2>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg leading-relaxed text-gray-400">
+                    At Flores.AI, we see marketing as a living, breathing ecosystem. Our AI technology acts as the perfect gardener, analyzing data to find the richest soil for your brand to take root. But it’s our human touch that nurtures every campaign, ensuring your message flourishes with authenticity and purpose. We believe in growth that is not just fast, but also sustainable and truly meaningful.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-32 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">What We Do</h2>
+            <p class="text-lg text-center max-w-2xl mx-auto mb-16 text-gray-400">
+                Our suite of services is built on the dual foundation of powerful AI and expert human strategy to deliver results that matter.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1: AI-Powered SEO -->
+                <div class="p-8 card-bg rounded-xl shadow-md transform transition-all hover:scale-105 hover:shadow-lg">
+                    <div class="flex items-center justify-center w-16 h-16 bg-red-accent rounded-full mb-6">
+                        <svg class="w-8 h-8 text-vibrant-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-vibrant-white">AI-Powered SEO</h3>
+                    <p class="text-gray-400">Our intelligent algorithms analyze market trends and competitor data to craft an organic strategy that guarantees top-tier search rankings.</p>
+                </div>
+                <!-- Service 2: Predictive Ad Campaigns -->
+                <div class="p-8 card-bg rounded-xl shadow-md transform transition-all hover:scale-105 hover:shadow-lg">
+                    <div class="flex items-center justify-center w-16 h-16 bg-red-accent rounded-full mb-6">
+                        <svg class="w-8 h-8 text-vibrant-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5L6 9l-5 4V9a2 2 0 012-2h3L11 5zm7 4l-5 4v-4l5-4zm5-4v10a2 2 0 01-2 2h-3l-5-4v-4l5-4zM12 19l-5-4v-4l5-4z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-vibrant-white">Predictive Ad Campaigns</h3>
+                    <p class="text-gray-400">We use machine learning to forecast consumer behavior, ensuring your ad spend reaches the right audience at the perfect moment for maximum ROI.</p>
+                </div>
+                <!-- Service 3: Data-Driven Content -->
+                <div class="p-8 card-bg rounded-xl shadow-md transform transition-all hover:scale-105 hover:shadow-lg">
+                    <div class="flex items-center justify-center w-16 h-16 bg-red-accent rounded-full mb-6">
+                        <svg class="w-8 h-8 text-vibrant-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.5 14.5L12 18L8.5 14.5M12 18V2M12 2A6 6 0 0118 8V18A6 6 0 0112 24M12 2A6 6 0 006 8V18A6 6 0 0012 24"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-vibrant-white">Data-Driven Content</h3>
+                    <p class="text-gray-400">Our AI identifies trending topics and audience preferences, allowing us to create content that resonates deeply and drives authentic engagement.</p>
+                    <div class="mt-4">
+                        <label for="content-topic" class="block text-gray-400 font-semibold mb-2 text-sm">Generate ideas for:</label>
+                        <input type="text" id="content-topic" name="content-topic" class="w-full p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent card-bg text-vibrant-white text-sm" placeholder="e.g., sustainable fashion">
+                        <button type="button" id="generate-ideas-button" class="mt-4 w-full bg-red-accent text-vibrant-white font-semibold py-2 rounded-full shadow-lg hover:bg-opacity-90 transition-colors duration-300 text-sm">
+                            ✨ Generate Ideas
+                        </button>
+                        <div id="content-ideas-output" class="mt-4 text-sm text-gray-400 list-disc list-inside space-y-2"></div>
+                        <div id="ideas-loading-message" class="hidden text-center text-sm text-gray-400 mt-2">Generating ideas...</div>
+                    </div>
+                </div>
+                <!-- Service 4: Marketing Automation -->
+                <div class="p-8 card-bg rounded-xl shadow-md transform transition-all hover:scale-105 hover:shadow-lg">
+                    <div class="flex items-center justify-center w-16 h-16 bg-red-accent rounded-full mb-6">
+                        <svg class="w-8 h-8 text-vibrant-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.5l8 4.5V17L12 21.5 4 17V6.5L12 2zm0 0v10M12 6.5L4 11V17M12 6.5L20 11V17"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-vibrant-white">Marketing Automation</h3>
+                    <p class="text-gray-400">Streamline your campaigns and lead nurturing with smart automation that saves time while personalizing every customer interaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 md:py-32 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Hear from Our Clients</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card-bg p-8 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <p class="text-lg italic text-gray-400 mb-4">"Flores.AI transformed our SEO strategy. We saw a 120% increase in organic traffic within six months. Their data-driven approach is truly revolutionary."</p>
+                    <p class="font-semibold text-vibrant-white">- Jane Doe</p>
+                    <p class="text-sm text-gray-400">Founder, E-commerce Co.</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="card-bg p-8 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <p class="text-lg italic text-gray-400 mb-4">"The predictive ad campaigns were a game-changer. Our ad spend became incredibly efficient, leading to a 4x return on investment. Highly recommend!"</p>
+                    <p class="font-semibold text-vibrant-white">- John Smith</p>
+                    <p class="text-sm text-gray-400">Marketing Director, Tech Startup</p>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="card-bg p-8 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <p class="text-lg italic text-gray-400 mb-4">"Their content strategy helped us find our voice and build a community. The insights they provided were invaluable for connecting with our audience."</p>
+                    <p class="font-semibold text-vibrant-white">- Sarah Chen</p>
+                    <p class="text-sm text-gray-400">Head of Communications, Non-Profit Org.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-32 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Send Us a Message</h2>
+            <div class="max-w-xl mx-auto p-8 rounded-xl border border-red-accent shadow-red card-bg">
+                <form id="contact-form" action="mailto:andrewfloresgarcia@yahoo.com" method="post" enctype="text/plain">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-400 font-semibold mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent card-bg text-vibrant-white" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-400 font-semibold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full p-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent card-bg text-vibrant-white" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-400 font-semibold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" class="w-full p-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent card-bg text-vibrant-white" required></textarea>
+                    </div>
+                    <div class="flex space-x-4 mb-6">
+                        <button type="button" id="draft-button" class="w-1/2 bg-red-accent text-vibrant-white font-semibold py-4 px-8 rounded-full shadow-lg hover:bg-opacity-90 transition-colors duration-300">
+                            ✨ Draft My Message
+                        </button>
+                        <button type="submit" class="w-1/2 bg-red-accent text-vibrant-white font-semibold py-4 px-8 rounded-full shadow-lg hover:bg-opacity-90 transition-colors duration-300">
+                            Start Your Growth Journey
+                        </button>
+                    </div>
+                    <div id="loading-message" class="hidden text-center text-sm text-gray-400 mt-2">Drafting message...</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-vibrant-white py-8">
+        <div class="container mx-auto px-6 text-center text-sm flex flex-col items-center">
+            <p>&copy; 2024 Flores.AI. All rights reserved.</p>
+            <div class="flex mt-4 space-x-6">
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/" target="_blank" class="text-gray-400 hover:text-red-accent transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.761 0-.971.784-1.76 1.75-1.76s1.75.789 1.75 1.76c0 .971-.784 1.761-1.75 1.761zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.793 7 3.236v6.004z"/>
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/" target="_blank" class="text-gray-400 hover:text-red-accent transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12.525 10.32c-.178-.003-.356-.003-.535 0-.001.217-.003.435 0 .653.475.297.949.593 1.424.89-.001.32-.001.64.002.96-.002.09-.001.18-.002.271-.004 1.258.053 2.515.176 3.768.17 0 .17.001.34 0 .003-.138.005-.275.004-.413.001-.469-.002-.937-.002-1.405-.002-.072-.002-.143-.004-.216-.001-1.018-.001-2.036-.004-3.054-.002-.132.001-.263.003-.395.001-.416.002-.832-.001-1.248-.003-.272.001-.545 0-.817-.001-.067-.002-.134-.001-.201-.002-.178-.003-.356-.003-.535 0zm-.002-.002c0 .002 0 .002 0 .002z"/>
+                        <path d="M12.525 10.32c-.178-.003-.356-.003-.535 0-.001.217-.003.435 0 .653.475.297.949.593 1.424.89-.001.32-.001.64.002.96-.002.09-.001.18-.002.271-.004 1.258.053 2.515.176 3.768.17 0 .17.001.34 0 .003-.138.005-.275.004-.413.001-.469-.002-.937-.002-1.405-.002-.072-.002-.143-.004-.216-.001-1.018-.001-2.036-.004-3.054-.002-.132.001-.263.003-.395.001-.416.002-.832-.001-1.248-.003-.272.001-.545 0-.817-.001-.067-.002-.134-.001-.201-.002-.178-.003-.356-.003-.535 0zm-.002-.002c0 .002 0 .002 0 .002z"/>
+                    </svg>
+                </a>
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/" target="_blank" class="text-gray-400 hover:text-red-accent transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.145 4.962 1.88 5.107 5.131.058 1.267.07 1.647.07 4.85s-.012 3.584-.07 4.85c-.145 3.252-1.88 4.962-5.131 5.107-1.267.058-1.647.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.145-4.962-1.88-5.107-5.131-.058-1.267-.07-1.647-.07-4.85s.012-3.584.07-4.85c.145-3.252 1.88-4.962 5.131-5.107 1.267-.058 1.647-.07 4.85-.07zm0-2.163c-3.328 0-3.725.012-5.068.071-4.168.185-6.046 2.112-6.232 6.232-.059 1.343-.071 1.74-.071 5.068s.012 3.725.071 5.068c.186 4.12 2.064 6.046 6.232 6.232 1.343.059 1.74.071 5.068.071s3.725-.012 5.068-.071c4.168-.186 6.046-2.112 6.232-6.232.059-1.343.071-1.74.071-5.068s-.012-3.725-.071-5.068c-.186-4.12-2.064-6.046-6.232-6.232-1.343-.059-1.74-.071-5.068-.071zm0 8.583c-2.433 0-4.417 1.984-4.417 4.417s1.984 4.417 4.417 4.417 4.417-1.984 4.417-4.417-1.984-4.417-4.417-4.417zm0 6.649c-1.235 0-2.232-.997-2.232-2.232s.997-2.232 2.232-2.232 2.232.997 2.232 2.232-.997 2.232-2.232 2.232zm5.72-8.528c-.808 0-1.464.656-1.464 1.464s.656 1.464 1.464 1.464 1.464-.656 1.464-1.464-.656-1.464-1.464-1.464z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const cursor = document.querySelector('.cursor-dot');
+        const interactiveElements = document.querySelectorAll('a, button, input, textarea');
+        const messageTextarea = document.getElementById('message');
+        const draftButton = document.getElementById('draft-button');
+        const loadingMessage = document.getElementById('loading-message');
+
+        const contentTopicInput = document.getElementById('content-topic');
+        const generateIdeasButton = document.getElementById('generate-ideas-button');
+        const ideasOutput = document.getElementById('content-ideas-output');
+        const ideasLoadingMessage = document.getElementById('ideas-loading-message');
+
+        // Custom cursor effect
+        document.body.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.classList.add('large');
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.classList.remove('large');
+            });
+        });
+
+        // Gemini API integration for contact message
+        draftButton.addEventListener('click', async () => {
+            loadingMessage.classList.remove('hidden');
+            draftButton.disabled = true;
+            messageTextarea.value = '';
+
+            const prompt = "Act as a potential client and draft a brief, professional inquiry to a digital marketing agency named Flores.AI. The message should express interest in their AI-powered marketing services and request a consultation or a quote.";
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+            };
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API error: ${response.status} ${response.statusText}`);
+                }
+                const result = await response.json();
+                const draftedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (draftedText) {
+                    messageTextarea.value = draftedText;
+                } else {
+                    console.error("Failed to get drafted text from API response.");
+                    messageTextarea.value = "Unable to draft message at this time. Please try again.";
+                }
+            } catch (error) {
+                console.error("Error drafting message:", error);
+                messageTextarea.value = "An error occurred while drafting the message. Please try again.";
+            } finally {
+                loadingMessage.classList.add('hidden');
+                draftButton.disabled = false;
+            }
+        });
+
+        // Gemini API integration for content ideas
+        generateIdeasButton.addEventListener('click', async () => {
+            const topic = contentTopicInput.value.trim();
+            if (!topic) {
+                ideasOutput.innerHTML = '<p class="text-red-accent">Please enter a topic to generate ideas.</p>';
+                return;
+            }
+
+            ideasOutput.innerHTML = '';
+            ideasLoadingMessage.classList.remove('hidden');
+            generateIdeasButton.disabled = true;
+
+            const prompt = `Act as an expert digital marketing content strategist. Provide a list of 5-7 creative content ideas (e.g., blog posts, videos, social media campaigns) for a digital marketing agency. The ideas should be based on the following topic: "${topic}". Present the ideas as a numbered list.`;
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+            };
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API error: ${response.status} ${response.statusText}`);
+                }
+                const result = await response.json();
+                const generatedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (generatedText) {
+                    const ideas = generatedText.split('\n').filter(line => line.trim() !== '');
+                    let listHtml = '';
+                    ideas.forEach(idea => {
+                        listHtml += `<li class="mt-2 text-gray-400">${idea.replace(/^\d+\.\s*/, '')}</li>`;
+                    });
+                    ideasOutput.innerHTML = `<ul class="list-disc list-inside space-y-2 text-vibrant-white">${listHtml}</ul>`;
+                } else {
+                    console.error("Failed to get generated text from API response.");
+                    ideasOutput.innerHTML = '<p class="text-red-accent">Unable to generate ideas at this time. Please try again.</p>';
+                }
+            } catch (error) {
+                console.error("Error generating ideas:", error);
+                ideasOutput.innerHTML = '<p class="text-red-accent">An error occurred while generating ideas. Please try again.</p>';
+            } finally {
+                ideasLoadingMessage.classList.add('hidden');
+                generateIdeasButton.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
